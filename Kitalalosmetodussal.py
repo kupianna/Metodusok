@@ -1,4 +1,8 @@
+import random
+
+
 def szamgeneralas():
+    szam=random.randint(a:0, b:9)
     print("titkos szám generálása")
 
 
