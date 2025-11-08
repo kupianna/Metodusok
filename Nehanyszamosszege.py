@@ -1,2 +1,2 @@
 from Osszeg import nehanyszamosszege
-nehanyszamosszege()
+nehanyszamosszege(23)
